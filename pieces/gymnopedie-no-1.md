@@ -37,10 +37,10 @@ I chose this as my first return piece because its stillness makes listening the 
 ## Score access
 
 <!-- BEGIN GENERATED SCORE ACCESS -->
-- **Musicnotes:** [Gymnopédie No. 1 (MN0082159)](https://www.musicnotes.com/sheetmusic/erik-satie/gymnop%C3%A9die-no-1/MN0082159)
-- **Musicnotes subscription:** Verified as eligible for a Musicnotes Pro Credit.
-- **forScore Pro:** Verified for download through forScore's [Musicnotes service integration](https://forscore.co/kb/musicnotes/) after acquisition.
-- **Verified:** 2026-08-02
+- **Exact Musicnotes listing:** [Musicnotes MN0082159](https://www.musicnotes.com/sheetmusic/erik-satie/gymnop%C3%A9die-no-1/MN0082159)
+- **Pro Credit eligibility:** Verified as eligible for a Musicnotes Pro Credit. This does not imply unlimited subscription access.
+- **forScore import:** Verified that the acquired score can be imported through [forScore's Musicnotes integration](https://forscore.co/kb/musicnotes/).
+- **Verified on:** 2026-08-02
 <!-- END GENERATED SCORE ACCESS -->
 
 ## Edition notes

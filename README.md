@@ -24,7 +24,7 @@ The fuller rationale lives in [PHILOSOPHY.md](PHILOSOPHY.md).
 
 This repository contains my commentary, links, and metadata—not copyrighted scores.
 
-For every recommended piece, I include a direct link to a lawful score on Musicnotes, confirm that it is available through my Musicnotes subscription, and note that I can use the score in forScore Pro. I date each check so readers know when availability was last verified.
+For every recommended piece, I verify the exact Musicnotes listing, identify whether that listing is eligible for a Musicnotes Pro Credit, and confirm that the acquired score can be imported into forScore. Pro Credit eligibility is one acquisition option; it does not mean a subscription provides unlimited access to the Musicnotes catalogue. I date each check so readers know when access was last verified.
 
 ## My four-tool setup
 
@@ -36,20 +36,18 @@ The [`notion/`](notion/) directory contains a deliberately small, reusable journ
 
 ## Repository map
 
-- [Current repertoire](curriculum/repertoire.md) — the generated public sequence and direct score links
-- [`curriculum/`](curriculum/) — the ordered learning path
+- [Current curriculum](CURRICULUM.md) — the generated public sequence and direct score links
 - [`pieces/`](pieces/) — the canonical metadata and notes for individual works
 - [`albums/`](albums/) — album-level guides and collections
-- [`exports/`](exports/) — generated machine-readable views of the public catalogue
-- [`notion/`](notion/) — reusable seed and operating guide for a private practice journal
-- [`templates/`](templates/) — reusable contribution templates
-- [`resources/`](resources/) — supporting references and learning resources
+- [`notion/`](notion/) — reusable seeds and one complete setup guide for a private practice journal
+- [`templates/piece.md`](templates/piece.md) — the reusable piece-entry template
+- [`scripts/generate.py`](scripts/generate.py) — generation and repository validation
 
 ## One source of truth
 
-Each public piece page owns its title, composer, place in the sequence, difficulty, edition, skills, and verified score access. A small generator derives the public repertoire table, album piece lists, score-access blocks, and [public catalogue export](exports/public-catalog.csv) from those pages.
+Each public piece page owns its title, composer, place in the sequence, difficulty, edition, skills, and verified score access. A small generator derives only the outputs readers use: [CURRICULUM.md](CURRICULUM.md), album piece lists, page headings, and score-access blocks.
 
-I commit the derived files so they remain easy to read and reuse. Continuous integration regenerates them independently and rejects a change when the committed results are stale. My private journal is deliberately outside that pipeline. See [CONTRIBUTING.md](CONTRIBUTING.md) for the editing workflow.
+I commit those derived sections and files so they remain easy to read. Continuous integration regenerates them independently, validates the headers-only journal seeds and local links, and rejects stale results. My private journal is deliberately outside that pipeline. See [CONTRIBUTING.md](CONTRIBUTING.md) for the editing workflow.
 
 ## Project status
 

@@ -38,7 +38,7 @@ The central test remains simple: does this music belong on my journey, and does 
 
 ## Legal and practical access
 
-I link to lawful sheet-music sources and never republish copyrighted scores. A recommendation is only useful to me if I can obtain the music and use it in my actual practice setup. Before a piece enters the curriculum, I therefore verify its direct score link against my Musicnotes subscription and confirm that I can use it in forScore Pro.
+I link to lawful sheet-music sources and never republish copyrighted scores. A recommendation is only useful to me if I can obtain the music and use it in my actual practice setup. Before a piece enters the curriculum, I therefore verify the exact Musicnotes listing, record whether it is eligible for a Musicnotes Pro Credit, and confirm that the acquired score can be imported into forScore. Eligibility for a Pro Credit is not unlimited subscription access to the catalogue.
 
 ## A living document
 

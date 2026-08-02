@@ -37,10 +37,10 @@ I love its combination of circular motion and wistfulness. It brings a clearer d
 ## Score access
 
 <!-- BEGIN GENERATED SCORE ACCESS -->
-- **Musicnotes:** [La valse d’Amélie (MN0091417)](https://www.musicnotes.com/sheetmusic/yann-tiersen/la-valse-damelie/MN0091417)
-- **Musicnotes subscription:** Verified as eligible for a Musicnotes Pro Credit.
-- **forScore Pro:** Verified for download through forScore's [Musicnotes service integration](https://forscore.co/kb/musicnotes/) after acquisition.
-- **Verified:** 2026-08-02
+- **Exact Musicnotes listing:** [Musicnotes MN0091417](https://www.musicnotes.com/sheetmusic/yann-tiersen/la-valse-damelie/MN0091417)
+- **Pro Credit eligibility:** Verified as eligible for a Musicnotes Pro Credit. This does not imply unlimited subscription access.
+- **forScore import:** Verified that the acquired score can be imported through [forScore's Musicnotes integration](https://forscore.co/kb/musicnotes/).
+- **Verified on:** 2026-08-02
 <!-- END GENERATED SCORE ACCESS -->
 
 ## Edition notes
