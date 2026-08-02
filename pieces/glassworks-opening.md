@@ -4,7 +4,7 @@
   "title": "Glassworks: No. 1, Opening",
   "composer": "Philip Glass",
   "album": "01-flow",
-  "order": 5,
+  "order": 9,
   "difficulty": 3,
   "edition": "Original",
   "skills": ["Hand Independence", "Rhythm", "Endurance"],

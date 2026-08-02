@@ -4,7 +4,7 @@
   "title": "Comptine d’un autre été: L’après-midi",
   "composer": "Yann Tiersen",
   "album": "01-flow",
-  "order": 4,
+  "order": 7,
   "difficulty": 2.5,
   "edition": "Original",
   "skills": ["Broken Chords", "Hand Independence", "Voicing", "Rhythm"],

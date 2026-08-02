@@ -61,7 +61,7 @@ I commit those derived sections and files so they remain easy to read. Continuou
 
 ## Project status
 
-The first two albums and seven-piece re-entry sequence are now published. I'll extend the curriculum incrementally, checking every entry against my philosophy and sheet-access requirements.
+The first four albums and seventeen-piece early sequence are now published. They move from re-entry and rhythmic continuity into longer lyrical lines, inner-voice listening, color, and refined rubato. I'll extend the curriculum incrementally, checking every entry against my philosophy and sheet-access requirements.
 
 ## Contributing
 

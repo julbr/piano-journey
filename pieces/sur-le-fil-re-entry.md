@@ -4,7 +4,7 @@
   "title": "Sur le fil — re-entry version",
   "composer": "Yann Tiersen",
   "album": "00-homecoming",
-  "order": 3,
+  "order": 5,
   "difficulty": 2,
   "edition": "Easy",
   "skills": ["Broken Chords", "Hand Independence", "Rhythm", "Pedal"],

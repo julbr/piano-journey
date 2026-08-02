@@ -17,7 +17,9 @@ The goal is not to rush through easy music. It is to rebuild a habit of making a
 <!-- BEGIN GENERATED PIECES -->
 1. [Gymnopédie No. 1](../pieces/gymnopedie-no-1.md) — Erik Satie
 2. [Prelude in A major, Op. 28 No. 7](../pieces/prelude-a-major-op-28-no-7.md) — Frédéric Chopin
-3. [Sur le fil — re-entry version](../pieces/sur-le-fil-re-entry.md) — Yann Tiersen
+3. [Von fremden Ländern und Menschen, Op. 15 No. 1](../pieces/von-fremden-landern-und-menschen-op-15-no-1.md) — Robert Schumann
+4. [Gnossienne No. 1](../pieces/gnossienne-no-1.md) — Erik Satie
+5. [Sur le fil — re-entry version](../pieces/sur-le-fil-re-entry.md) — Yann Tiersen
 <!-- END GENERATED PIECES -->
 
 ## Readiness to continue
