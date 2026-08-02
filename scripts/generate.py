@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate public indexes and the reusable Notion seed from canonical Markdown."""
+"""Generate public indexes and exports from canonical Markdown."""
 
 from __future__ import annotations
 
@@ -18,7 +18,9 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 PIECES_DIR = ROOT / "pieces"
 ALBUMS_DIR = ROOT / "albums"
-REPERTOIRE_CSV = ROOT / "notion" / "repertoire.csv"
+PUBLIC_CATALOG_CSV = ROOT / "exports" / "public-catalog.csv"
+PRACTICE_PIECES_CSV = ROOT / "notion" / "practice-pieces.csv"
+LEGACY_NOTION_CATALOG_CSV = ROOT / "notion" / "repertoire.csv"
 CURRICULUM_MD = ROOT / "curriculum" / "repertoire.md"
 GITHUB_BLOB_ROOT = "https://github.com/julbr/piano-journey/blob/main"
 FORSCORE_MUSICNOTES_URL = "https://forscore.co/kb/musicnotes/"
@@ -43,18 +45,31 @@ ALLOWED_SKILLS = {
     "Voicing",
     "Waltz",
 }
-CSV_COLUMNS = [
+PUBLIC_CATALOG_COLUMNS = [
     "Piece",
     "Composer",
     "Album",
     "Order",
-    "Status",
     "Difficulty",
     "Edition",
     "Skills",
     "Musicnotes Link",
     "GitHub Piece",
-    "Public Curriculum",
+    "Musicnotes Pro Credit Eligible",
+    "forScore Import Verified",
+    "Verified On",
+]
+PRACTICE_PIECES_COLUMNS = [
+    "Piece",
+    "GitHub Piece",
+    "Status",
+    "Sheet Owned",
+    "forScore Imported",
+    "Started",
+    "Last Practiced",
+    "Mastered",
+    "Favorite",
+    "Next Focus",
 ]
 
 
@@ -263,11 +278,11 @@ def render_score_access(piece: Piece) -> str:
     )
 
 
-def render_repertoire_csv(pieces: list[Piece], albums: dict[str, Album]) -> str:
+def render_public_catalog_csv(pieces: list[Piece], albums: dict[str, Album]) -> str:
     output = io.StringIO(newline="")
-    writer = csv.DictWriter(output, fieldnames=CSV_COLUMNS, lineterminator="\n")
+    writer = csv.DictWriter(output, fieldnames=PUBLIC_CATALOG_COLUMNS, lineterminator="\n")
     writer.writeheader()
-    for index, piece in enumerate(pieces):
+    for piece in pieces:
         difficulty = f"{piece.difficulty:g}" if isinstance(piece.difficulty, float) else str(piece.difficulty)
         writer.writerow(
             {
@@ -275,16 +290,35 @@ def render_repertoire_csv(pieces: list[Piece], albums: dict[str, Album]) -> str:
                 "Composer": piece.composer,
                 "Album": albums[piece.album].title,
                 "Order": piece.order,
-                "Status": "Learning" if index == 0 else "Upcoming",
                 "Difficulty": difficulty,
                 "Edition": piece.edition,
                 "Skills": ", ".join(piece.skills),
                 "Musicnotes Link": piece.musicnotes_url,
                 "GitHub Piece": f"{GITHUB_BLOB_ROOT}/pieces/{piece.slug}.md",
-                "Public Curriculum": "TRUE",
+                "Musicnotes Pro Credit Eligible": "TRUE",
+                "forScore Import Verified": "TRUE",
+                "Verified On": piece.verified_on,
             }
         )
     return output.getvalue()
+
+
+def validate_static_notion_seed() -> None:
+    if LEGACY_NOTION_CATALOG_CSV.exists():
+        raise SourceError(
+            "notion/repertoire.csv is obsolete; the generated catalogue belongs in "
+            "exports/public-catalog.csv"
+        )
+    if not PRACTICE_PIECES_CSV.exists():
+        raise SourceError("notion/practice-pieces.csv is missing")
+
+    with PRACTICE_PIECES_CSV.open(encoding="utf-8", newline="") as handle:
+        rows = list(csv.reader(handle))
+    if rows != [PRACTICE_PIECES_COLUMNS]:
+        raise SourceError(
+            "notion/practice-pieces.csv must contain exactly the documented header row "
+            "and no catalogue data"
+        )
 
 
 def render_curriculum(pieces: list[Piece], albums: dict[str, Album]) -> str:
@@ -337,7 +371,7 @@ def relative(path: Path) -> str:
 
 def collect_outputs(pieces: list[Piece], albums: dict[str, Album]) -> dict[Path, str]:
     outputs: dict[Path, str] = {
-        REPERTOIRE_CSV: render_repertoire_csv(pieces, albums),
+        PUBLIC_CATALOG_CSV: render_public_catalog_csv(pieces, albums),
         CURRICULUM_MD: render_curriculum(pieces, albums),
     }
     for piece in pieces:
@@ -394,6 +428,7 @@ def main() -> int:
     args = parser.parse_args()
 
     try:
+        validate_static_notion_seed()
         albums = load_albums()
         pieces = load_pieces(albums)
         stale = apply_outputs(collect_outputs(pieces, albums), args.check)

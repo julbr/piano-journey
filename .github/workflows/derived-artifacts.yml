@@ -22,5 +22,5 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Validate sources and generated files
+      - name: Validate sources, public outputs, and static journal seed
         run: python3 scripts/generate.py --check
