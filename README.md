@@ -26,13 +26,19 @@ This repository contains my commentary, links, and metadata—not copyrighted sc
 
 For every recommended piece, I include a direct link to a lawful score on Musicnotes, confirm that it is available through my Musicnotes subscription, and note that I can use the score in forScore Pro. I date each check so readers know when availability was last verified.
 
+## My four-tool setup
+
+I use GitHub to publish the curriculum, Notion to keep my private practice journal, Musicnotes to acquire licensed scores, and forScore as my music stand.
+
+GitHub describes the path; Notion records my experience of walking it. The [`notion/`](notion/) directory contains a deliberately small, reusable seed for anyone who wants the same separation without copying my private journal.
+
 ## Repository map
 
 - [`curriculum/`](curriculum/) — the ordered learning path
 - [`pieces/`](pieces/) — notes on individual works
 - [`composers/`](composers/) — composer guides and repertoire context
 - [`albums/`](albums/) — album-level guides and collections
-- [`notion/`](notion/) — conventions for the companion Notion workspace
+- [`notion/`](notion/) — reusable seed and operating guide for a private practice journal
 - [`templates/`](templates/) — reusable contribution templates
 - [`resources/`](resources/) — supporting references and learning resources
 
