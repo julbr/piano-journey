@@ -15,10 +15,11 @@ The pieces ask for more continuity than Homecoming. I want to learn how to susta
 ## Pieces
 
 <!-- BEGIN GENERATED PIECES -->
-4. [Comptine d’un autre été: L’après-midi](../pieces/comptine-dun-autre-ete.md) — Yann Tiersen
-5. [Glassworks: No. 1, Opening](../pieces/glassworks-opening.md) — Philip Glass
-6. [La valse d’Amélie](../pieces/la-valse-damelie.md) — Yann Tiersen
-7. [Prelude in E minor, Op. 28 No. 4](../pieces/prelude-e-minor-op-28-no-4.md) — Frédéric Chopin
+6. [Arietta, Op. 12 No. 1](../pieces/arietta-op-12-no-1.md) — Edvard Grieg
+7. [Comptine d’un autre été: L’après-midi](../pieces/comptine-dun-autre-ete.md) — Yann Tiersen
+8. [Album Leaf in E minor, Op. 12 No. 7](../pieces/album-leaf-e-minor-op-12-no-7.md) — Edvard Grieg
+9. [Glassworks: No. 1, Opening](../pieces/glassworks-opening.md) — Philip Glass
+10. [La valse d’Amélie](../pieces/la-valse-damelie.md) — Yann Tiersen
 <!-- END GENERATED PIECES -->
 
 ## Readiness to continue

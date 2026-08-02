@@ -4,7 +4,7 @@
   "title": "La valse d’Amélie",
   "composer": "Yann Tiersen",
   "album": "01-flow",
-  "order": 6,
+  "order": 10,
   "difficulty": 3,
   "edition": "Original",
   "skills": ["Waltz", "Rhythm", "Pedal", "Voicing"],
