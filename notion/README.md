@@ -10,7 +10,7 @@ My **Practice Pieces** database contains pieces I have actually begun or deliber
 |---|---|---|
 | GitHub | Published map | Complete curriculum, order, albums, public metadata, rationale, guidance, and verified score links |
 | Notion | Private travel journal | Personal progress, dates, reflections, next focus, recordings, ownership, and practice history for pieces I have tried |
-| Musicnotes | Score shop | Exact licensed listings, arrangement previews, Pro Credit eligibility, and account ownership |
+| Score libraries and shops | Score sources | Exact lawful PDFs or licensed listings, arrangement and edition details, and account ownership where applicable |
 | forScore | Music stand | Acquired PDFs, measure-specific annotations, bookmarks, setlists, page turns, and performance use |
 
 GitHub owns public facts. Practice Pieces owns my current personal state. Practice Sessions owns the chronological record of what happened on a particular day. Public catalogue changes never require a matching Notion update unless my personal state changes, so no GitHub-to-Notion synchronization is needed or desired.
@@ -111,8 +111,8 @@ This avoids repeating Pieces, Key Win, Next Step, or Recording in two places.
 Do not import the complete curriculum. When I am ready to begin or deliberately try a piece:
 
 1. Read its canonical page in [CURRICULUM.md](../CURRICULUM.md).
-2. Open the exact verified Musicnotes listing and acquire or confirm the licensed score. Pro Credit eligibility does not mean unlimited subscription access.
-3. Import the acquired score through [forScore's Musicnotes integration](https://forscore.co/kb/musicnotes/).
+2. Open the first suitable verified score source. Prefer a lawful free public-domain or Creative Commons PDF; use a paid edition only when needed.
+3. Import the score as a standard PDF or through the documented provider integration. [forScore accepts standard PDFs](https://forscore.co/documentation/adding-files/), and it can also [download Musicnotes purchases](https://forscore.co/kb/musicnotes/).
 4. Create one Practice Pieces row.
 5. Copy only the displayed title and canonical `GitHub Piece` URL.
 6. Set `Status` to `Learning`.
@@ -132,7 +132,7 @@ Then open the chosen score and play before refining every field or view. The sho
 
 ### Adding a piece to the public curriculum
 
-1. Research the exact work or arrangement and verify the Musicnotes listing, Pro Credit eligibility, and forScore import.
+1. Research the exact work or arrangement and verify ordered free-first score options, their legal basis, direct links, and forScore import path. Record Musicnotes Pro Credit eligibility when applicable without implying unlimited catalogue access.
 2. Add or update the canonical GitHub piece page.
 3. Assign its album and curriculum order.
 4. Run the generator.
@@ -169,7 +169,7 @@ Personal observations do not automatically flow into GitHub. Promote one only af
 4. Replace any private future queue with the public GitHub curriculum; create a private row only when starting a piece.
 5. Keep personal status, dates, ownership, forScore state, ratings, next focus, notes, recordings, and session relations.
 6. Keep or add the canonical `GitHub Piece` link for public curriculum entries.
-7. Remove Composer, Album, Order, Difficulty, Edition, Skills, Musicnotes Link, and Public Curriculum from the private database.
+7. Remove Composer, Album, Order, Difficulty, Edition, Skills, public score links, and Public Curriculum from the private database.
 8. Point the Practice Sessions `Pieces` relation to Practice Pieces and preserve existing session history.
 
 ## Privacy boundary

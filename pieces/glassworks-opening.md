@@ -1,6 +1,6 @@
 ---
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "title": "Glassworks: No. 1, Opening",
   "composer": "Philip Glass",
   "album": "01-flow",
@@ -8,10 +8,21 @@
   "difficulty": 3,
   "edition": "Original",
   "skills": ["Hand Independence", "Rhythm", "Endurance"],
-  "musicnotes_url": "https://www.musicnotes.com/sheetmusic/philip-glass/glassworks-no-1-opening/MN0149841",
-  "musicnotes_pro_credit_eligible": true,
-  "forscore_musicnotes_import_verified": true,
-  "verified_on": "2026-08-02"
+  "copyright_status": "Copyrighted",
+  "score_sources": [
+    {
+      "provider": "Musicnotes",
+      "url": "https://www.musicnotes.com/sheetmusic/philip-glass/glassworks-no-1-opening/MN0149841",
+      "access": "Paid",
+      "edition": "Piano instrumental solo in C major",
+      "legal_status": "Licensed commercial edition",
+      "format": "Standard PDF through Musicnotes integration",
+      "forscore_import": "download through forScore's Musicnotes service",
+      "forscore_import_verified": true,
+      "musicnotes_pro_credit_eligible": true,
+      "verified_on": "2026-08-02"
+    }
+  ]
 }
 ---
 <!-- BEGIN GENERATED TITLE -->
@@ -37,9 +48,14 @@ I am drawn to the way this music turns repetition into changing light. It asks f
 ## Score access
 
 <!-- BEGIN GENERATED SCORE ACCESS -->
-- **Exact Musicnotes listing:** [Musicnotes MN0149841](https://www.musicnotes.com/sheetmusic/philip-glass/glassworks-no-1-opening/MN0149841)
-- **Pro Credit eligibility:** Verified as eligible for a Musicnotes Pro Credit. This does not imply unlimited subscription access.
-- **forScore import:** Verified that the acquired score can be imported through [forScore's Musicnotes integration](https://forscore.co/kb/musicnotes/).
+### Primary: Musicnotes (paid)
+
+- **Exact score:** [Musicnotes MN0149841](https://www.musicnotes.com/sheetmusic/philip-glass/glassworks-no-1-opening/MN0149841)
+- **Edition or arrangement:** Piano instrumental solo in C major
+- **Legal access:** Licensed commercial edition
+- **Format:** Standard PDF through Musicnotes integration
+- **forScore:** Verified import path: download through forScore's Musicnotes service. See [forScore's import guidance](https://forscore.co/kb/musicnotes/).
+- **Pro Credit eligibility:** Verified as eligible. This does not imply unlimited subscription access to the Musicnotes catalogue.
 - **Verified on:** 2026-08-02
 <!-- END GENERATED SCORE ACCESS -->
 

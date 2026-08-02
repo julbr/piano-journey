@@ -20,23 +20,33 @@ Feedback and suggestions are welcome. I may adopt them when they make this parti
 
 The fuller rationale lives in [PHILOSOPHY.md](PHILOSOPHY.md).
 
-## Sheet-music access
+## My Playing Stack
 
-This repository contains my commentary, links, and metadata—not copyrighted scores.
+I play from an **iPad** and use **forScore Pro** as my music stand for PDFs, annotations, bookmarks, setlists, and page turns. forScore is where I use music; it is not a sheet-music catalogue.
 
-For every recommended piece, I verify the exact Musicnotes listing, identify whether that listing is eligible for a Musicnotes Pro Credit, and confirm that the acquired score can be imported into forScore. Pro Credit eligibility is one acquisition option; it does not mean a subscription provides unlimited access to the Musicnotes catalogue. I date each check so readers know when access was last verified.
+This repository contains my commentary, links, and metadata—not third-party score files.
 
-## My four-tool setup
+I choose scores in this order:
 
-I use GitHub to publish the curriculum, Notion to keep my private practice journal, Musicnotes to acquire licensed scores, and forScore as my music stand.
+1. Free, lawful public-domain or Creative Commons PDFs from [IMSLP](https://imslp.org/), [Musopen](https://musopen.org/music/), [Mutopia Project](https://www.mutopiaproject.org/), or an equivalent reputable library.
+2. A low-cost, reputable paid PDF when the free editions are unsuitable.
+3. A specific paid edition or arrangement from [Musicnotes](https://www.musicnotes.com/), [Sheet Music Plus](https://www.sheetmusicplus.com/), [Noteflight Marketplace](https://www.noteflight.com/marketplace), [Presto Music](https://www.prestomusic.com/sheet-music), [Virtual Sheet Music](https://www.virtualsheetmusic.com/), [Carl Fischer](https://www.carlfischer.com/), [Theodore Presser/BriLee](https://www.presser.com/), or another reputable provider when copyright, arrangement, engraving quality, or editorial needs require it.
 
-GitHub describes the path; Notion records my experience of walking it. I use GitHub to publish the complete curriculum. My private Notion workspace contains only pieces I have actually begun or deliberately tried, so it does not need to mirror or synchronize with the catalogue.
+For public-domain repertoire, I prefer the free source. I pay when a contemporary work is still copyrighted or when a particular edition, arrangement, fingering, engraving, or format is materially better. Every selected score must be lawful and available as a downloadable PDF or through another verified path into forScore. Each piece page identifies the exact edition or arrangement, legal basis, format, import path, direct link, and verification date.
 
-The [`notion/`](notion/) directory contains a deliberately small, reusable journal seed for anyone who wants the same separation without copying my private notes.
+A subscription or credit program may reduce a purchase price, but catalogue availability is not ownership and no subscription should be read as unlimited access to every score.
+
+GitHub is my published map, Notion is my private travel journal, score libraries and shops supply the music, and forScore is my music stand. My Notion workspace contains only pieces I have begun or deliberately tried, so it does not mirror the public catalogue. The [`notion/`](notion/) directory is a small, reusable journal seed without my private notes.
+
+## Using ChatGPT with Piano Journey
+
+I use ChatGPT as a practice coach and research partner: to choose today's focus, log what happened, diagnose a difficult texture, place a proposed piece in the progression, find bridge repertoire that suits my taste, and compare lawful score editions. [CHATGPT.md](CHATGPT.md) explains the workflow and includes ready-to-use prompts.
 
 ## Repository map
 
 - [Current curriculum](CURRICULUM.md) — the generated public sequence and direct score links
+- [Using ChatGPT](CHATGPT.md) — practice, repertoire, and score-research prompts
+- [`AGENTS.md`](AGENTS.md) — focused guardrails for AI collaborators editing the public project
 - [`pieces/`](pieces/) — the canonical metadata and notes for individual works
 - [`albums/`](albums/) — album-level guides and collections
 - [`notion/`](notion/) — reusable seeds and one complete setup guide for a private practice journal
