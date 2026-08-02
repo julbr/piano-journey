@@ -7,75 +7,65 @@ Use this mental model:
 - **Musicnotes = score shop**
 - **forScore = music stand**
 
-The durable rule is: **GitHub describes the path; Notion records the experience of walking it.**
+The durable rule is: **GitHub describes every path I may take; Notion records only the paths I actually begin or deliberately try.**
 
 ## Source-of-truth rules
 
-1. Public and generally reusable curriculum information belongs in GitHub first.
-2. Personal experience, progress, and practice history belong in Notion.
-3. A curriculum piece normally enters GitHub before it is added to Notion.
-4. Private experimental pieces may be added to Notion without entering the public curriculum.
-5. Personal observations do not automatically flow back into GitHub.
-6. A private discovery may be promoted to GitHub only after it is rewritten as generally useful curriculum guidance.
-7. GitHub wins for album, order, public difficulty, recommended edition, public skills, and verified links.
-8. Notion wins for personal status, dates, ownership, import state, rating, next focus, notes, and recordings.
-9. The structured front matter in the public piece pages is the canonical copy of reusable repertoire metadata.
-10. The repository generator derives the public repertoire table, album lists, and reusable Notion CSV from that metadata.
-11. When the public curriculum changes, update existing public metadata in the private Notion database without deleting private history.
-12. The CSV generation is automatic, but synchronization into a private Notion workspace remains manual by design.
+1. GitHub contains the complete public curriculum and every piece I may play.
+2. Canonical piece pages own title, composer, album, order, public difficulty, edition, skills, verified score access, public rationale, generally useful guidance, progression, and readiness criteria.
+3. Notion contains only pieces I have started, practiced, or deliberately tried as private experiments.
+4. Practice Pieces owns personal status, dates, ownership, forScore import state, rating, next focus, private conclusions, and recordings.
+5. Practice Sessions owns the chronological record of what happened on a particular day.
+6. A private experiment may exist in Notion without entering GitHub.
+7. Personal observations do not automatically flow into GitHub. I promote one only after rewriting it as generally useful guidance.
+8. Public catalogue changes never require a matching Notion update unless my personal state has changed.
+9. No GitHub-to-Notion catalogue synchronization is needed or desired.
 
-Copyrighted sheet-music PDFs stay in the licensed acquisition and practice systems. They must never be committed to GitHub. Private Notion URLs and workspace-specific IDs are also never required configuration.
+The generator derives only public outputs: the curriculum table, album lists, score-access blocks, headings, and `exports/public-catalog.csv`. It does not populate Practice Pieces.
 
-## Adding a curriculum piece
+Copyrighted sheet-music PDFs stay in Musicnotes and forScore. They must never be committed to GitHub. Private Notion URLs, workspace IDs, credentials, and synchronization services are neither required nor supported.
 
-A new piece is researched and accepted into the curriculum:
+## Adding a piece to the public curriculum
 
-1. Verify the exact edition and direct sheet link.
-2. Add the public metadata and rationale to GitHub.
-3. Assign the album and order.
-4. Add its public piece page.
-5. Run the generator and commit its derived artifacts.
-6. Add or import it into Notion as `Upcoming`.
-7. Keep ownership, import state, and practice plans private in Notion.
+1. Research the exact work or arrangement and verify its score access.
+2. Add or update the canonical GitHub piece page.
+3. Assign its album and curriculum order.
+4. Run the generator.
+5. Commit the public derived artifacts.
+6. Do nothing in Notion yet.
 
-## Personal fingering discovery
+## Starting a piece
 
-During practice, I discover an effective fingering:
+Only when I am ready to begin:
 
-1. I mark it directly on the forScore score when it is tied to a specific measure.
-2. I record the durable conclusion on the private Notion piece page.
-3. I do not automatically modify GitHub.
-4. If the insight appears broadly useful, I rewrite it generically and propose it for the public piece page.
-
-## Trying and disliking a piece privately
-
-I try a piece privately and dislike it:
-
-1. I mark it `Dropped` in Notion and keep the private notes.
-2. The public curriculum does not automatically change.
-3. I evaluate separately whether the experience exposed a structural curriculum flaw or only a personal response at that moment.
+1. Read the canonical GitHub piece page.
+2. Acquire or confirm the licensed score.
+3. Import it into forScore.
+4. Create one Practice Pieces row.
+5. Link `GitHub Piece` to the canonical page.
+6. Set `Status` to `Learning`.
+7. Set `Started` and `Next Focus`.
 
 ## Public curriculum reorder
 
-The public sequence changes:
+Nothing changes in Notion. GitHub remains canonical for the current album and order.
 
-1. GitHub remains authoritative.
-2. I update `Album` and `Order` in Notion.
-3. I preserve practice sessions, dates, personal notes, and recordings.
+## Difficulty, skill, or edition change
 
-## Finding a better edition
+Nothing changes in Notion unless my personal ownership or practice state changes. The linked GitHub page always shows the current public guidance.
 
-A better edition becomes available:
+## Title correction and stable permalinks
 
-1. Verify the arrangement and direct link.
-2. Update GitHub first, including any edition caution.
-3. Update `Musicnotes Link` and `Edition` in Notion.
-4. Keep personal practice history unchanged.
+Update the displayed title in the canonical GitHub front matter and run the generator. A published piece-page filename is a stable permalink and should not be renamed merely because the displayed title changes. Existing Practice Pieces rows may keep their historical wording or be corrected manually; no synchronization is required.
+
+## Private experiment
+
+A private experiment may be created in Practice Pieces without entering GitHub. I use the same private status and reflection fields, leave `GitHub Piece` blank, and decide separately whether the work belongs in the public curriculum.
 
 ## What belongs where during practice
 
 Use forScore for measure-specific information: fingerings, pedal marks, circled notes, section brackets, page annotations, and performance setlists.
 
-Use the private Notion piece page for durable conclusions: what changed the sound, what removed tension, which interpretation feels right, and what needs focused work next.
+Use the private Notion piece page for durable conclusions: what changed the sound, what removed tension, which interpretation feels right, persistent difficulties, and what needs focused work next.
 
-Use a Practice Session entry for what happened today. Use the piece page for what I have learned about the piece overall.
+Use a Practice Session entry for what happened today. Use the Practice Pieces page for what I have learned about the piece overall.

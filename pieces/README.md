@@ -6,4 +6,6 @@ Every entry must use [`templates/piece.md`](../templates/piece.md), include a di
 
 Use lowercase, hyphen-separated filenames. Distinguish arrangements when their difficulty or musical content differs substantially.
 
-The structured front matter is canonical. Run `python3 scripts/generate.py` after a change; it updates the visible score-access block, album lists, public repertoire table, and Notion seed from that metadata.
+Once published, a filename is a stable permalink. Correct the displayed `title` in front matter when needed, but do not rename an established file merely to make its slug follow the corrected title.
+
+The structured front matter is canonical. Run `python3 scripts/generate.py` after a change; it updates the visible score-access block, album lists, public repertoire table, and public catalogue export from that metadata.

@@ -1,29 +1,29 @@
-# Piece title
+## Next focus
 
-## Why I chose this piece
+Name the one concrete musical or technical result I want from the next session.
 
-This section is intentionally first person. Piano Journey reflects my personal musical taste, so an accepted curriculum page should explain why I connect with the piece and why I gave it this place in the journey.
+## Practice discoveries
 
-## Edition choice or caution
+Record durable conclusions that should influence future practice.
 
-Record the exact edition or arrangement being used and any reason to avoid a nearby alternative.
+## Interpretation decisions
 
-## Practice notes
-
-Keep durable observations here. Put measure-specific markings directly on the score in forScore.
-
-## Interpretation notes
-
-Capture decisions about sound, voicing, tempo, rubato, pedal, phrasing, and character.
+Capture personal decisions about sound, voicing, tempo, rubato, pedal, phrasing, and character.
 
 ## Fingering decisions
 
-Summarize fingering discoveries worth remembering. Mark the exact fingering on the forScore score.
+Summarize fingering choices worth remembering. Measure-specific fingerings normally belong as annotations on the licensed score in forScore.
 
-## Recordings and references
+## Persistent difficulties
 
-Link inspiring interpretations and optional private recordings. Do not copy private recording links into the public GitHub repository.
+Track problems that remain across sessions rather than temporary friction from a single day.
 
-## Next milestone
+## Recordings
 
-Name one concrete musical result that would represent meaningful progress.
+Keep links or private recordings that help me evaluate progress. Do not copy private recording links into the public repository.
+
+## Personal reflection
+
+Record what the piece feels like to learn and whether I still want it in my active practice life.
+
+Measure-specific annotations normally belong in forScore. Durable conclusions that should survive beyond one session belong on this private Notion page.

@@ -1,42 +1,42 @@
 # Private Notion companion
 
-I use Notion as my private travel journal for Piano Journey. GitHub publishes the map; Notion records what happens while I follow it.
+I use Notion as my private travel journal for Piano Journey. GitHub publishes the complete map; Notion records what happens only after I start walking a particular part of it.
 
-The Notion workspace holds personal status, dates, next practice focus, reflections, fingering discoveries, interpretation notes, recordings, ownership state, forScore import state, and chronological practice sessions. Those details stay private. This directory contains only a reusable seed and instructions.
+My **Practice Pieces** database contains pieces I have actually begun or deliberately tried. It does not mirror the public curriculum. Composer, album, order, public difficulty, edition, skills, score links, verification, rationale, and generally useful guidance remain on the linked canonical GitHub page.
 
 ## Start playing
 
 The quickest useful setup is:
 
 1. Follow the [setup guide](setup-guide.md).
-2. Import [`repertoire.csv`](repertoire.csv).
-3. Mark one piece `Learning`.
-4. Acquire its licensed score through the linked Musicnotes listing.
-5. Download the purchase into forScore and begin playing.
+2. Import the headers-only [`practice-pieces.csv`](practice-pieces.csv).
+3. Import the headers-only [`practice-sessions.csv`](practice-sessions.csv).
+4. Choose a piece from the [public repertoire](../curriculum/repertoire.md) only when I am ready to begin it.
+5. Add its title and canonical GitHub link to Practice Pieces, acquire its licensed score, import it into forScore, and start playing.
 
-Do not wait until every property, view, or page looks perfect. The seed is intentionally small because the system exists to support piano practice, not replace it.
+The system exists to support piano practice, not replace it. I do not preload every possibility into my private journal.
 
 ## What each tool is for
 
 | Tool | Role | Holds |
 |---|---|---|
-| GitHub | Published map | Curriculum order, albums, public metadata, rationale, difficulty, skills, edition guidance, and verified score links |
-| Notion | Private travel journal | Personal progress, dates, reflections, next focus, recordings, ownership, and practice history |
+| GitHub | Published map | Complete curriculum, order, albums, public metadata, rationale, guidance, and verified score links |
+| Notion | Private travel journal | Only tried pieces: personal progress, dates, reflections, next focus, recordings, ownership, and practice history |
 | Musicnotes | Score shop | Licensed acquisition, arrangement previews, edition comparison, and account ownership |
-| forScore | Music stand | Licensed PDFs, annotations, bookmarks, setlists, page turns, and performance use |
+| forScore | Music stand | Licensed PDFs, measure-specific annotations, bookmarks, setlists, page turns, and performance use |
 
-See [the operating model](operating-model.md) for the source-of-truth rules and examples.
+See [the operating model](operating-model.md) for lifecycle and source-of-truth rules.
 
 ## Seed files
 
-- [`repertoire.csv`](repertoire.csv) is generated from the canonical public piece pages and contains the first seven curriculum entries. It deliberately excludes private dates, notes, ratings, recordings, ownership, and import state.
-- [`practice-sessions.csv`](practice-sessions.csv) contains headers only. It creates no fake history and carries no workspace-specific relation IDs.
-- [`piece-page-template.md`](piece-page-template.md) is the private page structure for a repertoire item.
-- [`practice-session-template.md`](practice-session-template.md) is a sub-one-minute reflection prompt.
+- [`practice-pieces.csv`](practice-pieces.csv) contains only the minimal Practice Pieces headers. It contains no curriculum rows and creates no fake personal state.
+- [`practice-sessions.csv`](practice-sessions.csv) contains only Practice Sessions headers. It carries no workspace-specific relation IDs.
+- [`piece-page-template.md`](piece-page-template.md) contains private reflection prompts without copying public catalogue content.
+- [`practice-session-template.md`](practice-session-template.md) is a sub-one-minute session prompt.
 - [`setup-guide.md`](setup-guide.md) gives the exact manual setup sequence.
 - [`operating-model.md`](operating-model.md) explains how information moves among the four tools.
 
-Every `GitHub Piece` value is generated from the corresponding public page. Do not edit this CSV directly; change the piece or album front matter and run `python3 scripts/generate.py` instead.
+The generated [`exports/public-catalog.csv`](../exports/public-catalog.csv) remains available for analysis, browsing, or people who explicitly want a catalogue copy. It is not the recommended private database and is not intended for ongoing Notion synchronization.
 
 ## Privacy boundary
 
@@ -50,4 +50,4 @@ Never commit any of the following to this public repository:
 - personal recordings; or
 - copyrighted sheet-music PDFs.
 
-The seed requires no fixed Notion IDs and assumes no automatic synchronization.
+The journal seed requires no fixed Notion IDs, private URLs, credentials, or synchronization service.

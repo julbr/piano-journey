@@ -30,9 +30,11 @@ A technically excellent piece may still be excluded because I don't love it, it 
 
 The structured front matter in `pieces/*.md` is the source of truth for piece metadata. Album titles live in the front matter of `albums/*.md`; the prose around each album's generated piece-list markers remains hand-authored.
 
+Published piece filenames are stable permalinks. If a displayed title needs correction, update the canonical `title` field and regenerate the derived heading and links; do not rename the file merely to match the correction.
+
 Do not edit these derived sections or files directly:
 
-- `notion/repertoire.csv`;
+- `exports/public-catalog.csv`;
 - `curriculum/repertoire.md`;
 - content between `BEGIN GENERATED` and `END GENERATED` markers on piece and album pages.
 
@@ -43,9 +45,9 @@ python3 scripts/generate.py
 python3 scripts/generate.py --check
 ```
 
-The first command updates every derived artifact. The second is the same validation used by continuous integration. It checks the schema, unique consecutive order, supported editions and skills, a direct Musicnotes URL with an embedded SKU, dated access verification, and byte-for-byte freshness of every generated output.
+The first command updates every derived public artifact. The second is the same validation used by continuous integration. It checks the schema, unique consecutive order, supported editions and skills, a direct Musicnotes URL with an embedded SKU, dated access verification, the static Practice Pieces seed, and byte-for-byte freshness of every generated output.
 
-Private Notion status and practice history are not synchronized. The generated CSV is a reusable import seed: its first piece is marked `Learning` and the remaining pieces are marked `Upcoming`.
+`notion/practice-pieces.csv` is intentionally a static, headers-only setup file. Do not populate it from the catalogue. Adding or reordering public repertoire requires no corresponding Notion change; a private Practice Pieces row is created only when I actually begin or deliberately try something.
 
 ## Copyright
 

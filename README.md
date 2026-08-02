@@ -30,7 +30,9 @@ For every recommended piece, I include a direct link to a lawful score on Musicn
 
 I use GitHub to publish the curriculum, Notion to keep my private practice journal, Musicnotes to acquire licensed scores, and forScore as my music stand.
 
-GitHub describes the path; Notion records my experience of walking it. The [`notion/`](notion/) directory contains a deliberately small, reusable seed for anyone who wants the same separation without copying my private journal.
+GitHub describes the path; Notion records my experience of walking it. I use GitHub to publish the complete curriculum. My private Notion workspace contains only pieces I have actually begun or deliberately tried, so it does not need to mirror or synchronize with the catalogue.
+
+The [`notion/`](notion/) directory contains a deliberately small, reusable journal seed for anyone who wants the same separation without copying my private notes.
 
 ## Repository map
 
@@ -39,15 +41,16 @@ GitHub describes the path; Notion records my experience of walking it. The [`not
 - [`pieces/`](pieces/) — the canonical metadata and notes for individual works
 - [`composers/`](composers/) — composer guides and repertoire context
 - [`albums/`](albums/) — album-level guides and collections
+- [`exports/`](exports/) — generated machine-readable views of the public catalogue
 - [`notion/`](notion/) — reusable seed and operating guide for a private practice journal
 - [`templates/`](templates/) — reusable contribution templates
 - [`resources/`](resources/) — supporting references and learning resources
 
 ## One source of truth
 
-Each public piece page owns its title, composer, place in the sequence, difficulty, edition, skills, and verified score access. A small generator derives the public repertoire table, album piece lists, score-access blocks, and reusable Notion CSV from those pages.
+Each public piece page owns its title, composer, place in the sequence, difficulty, edition, skills, and verified score access. A small generator derives the public repertoire table, album piece lists, score-access blocks, and [public catalogue export](exports/public-catalog.csv) from those pages.
 
-I commit the derived files so they remain easy to read and import. Continuous integration regenerates them independently and rejects a change when the committed results are stale. See [CONTRIBUTING.md](CONTRIBUTING.md) for the editing workflow.
+I commit the derived files so they remain easy to read and reuse. Continuous integration regenerates them independently and rejects a change when the committed results are stale. My private journal is deliberately outside that pipeline. See [CONTRIBUTING.md](CONTRIBUTING.md) for the editing workflow.
 
 ## Project status
 

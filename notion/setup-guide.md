@@ -1,39 +1,24 @@
 # Notion setup guide
 
-This is a manual setup by design. It creates a private practice journal without storing workspace-specific IDs or credentials in GitHub.
+This manual setup creates a minimal private practice journal without mirroring the public GitHub catalogue or storing workspace-specific IDs and credentials in the repository.
 
 CSV import may not create relations, views, select options, or final property types automatically. Check each property after import.
 
 ## 1. Create the private home page
 
-Create a private Notion page called **Piano Journey**. Keep it private unless you deliberately choose to share it.
+Create a private Notion page called **Piano Journey**. I keep it private unless I deliberately choose to share it.
 
-## 2. Import the Repertoire seed
+## 2. Create Practice Pieces
 
-On the Piano Journey page, import [`repertoire.csv`](repertoire.csv) as a new database named **Repertoire**.
+Import [`practice-pieces.csv`](practice-pieces.csv) as a database named **Practice Pieces**. The file contains headers only; an empty database is the correct starting state.
 
 Configure the imported properties:
 
 | Property | Type |
 |---|---|
 | Piece | Title |
-| Composer | Text |
-| Album | Select |
-| Order | Number |
-| Status | Select |
-| Difficulty | Number |
-| Edition | Select |
-| Skills | Multi-select |
-| Musicnotes Link | URL |
 | GitHub Piece | URL |
-| Public Curriculum | Checkbox |
-
-The public difficulty values are provisional estimates on a 1–5 scale. Personal difficulty experience belongs in private notes, not in the public seed.
-
-Add these private properties manually:
-
-| Property | Type |
-|---|---|
+| Status | Select |
 | Sheet Owned | Checkbox |
 | forScore Imported | Checkbox |
 | Started | Date |
@@ -42,67 +27,22 @@ Add these private properties manually:
 | Favorite | Number |
 | Next Focus | Text |
 
-Leave the private properties blank until real practice gives them meaning.
-
-## 3. Configure the options
-
-Create these **Album** options:
-
-- `00 — Homecoming`
-- `01 — Flow`
-- `02 — Independence`
-- `03 — Color`
-- `04 — Romantic Singing`
-- `05 — Pamart Runway`
-- `Someday`
+Add a `Practice Sessions` property manually as a relation to the Practice Sessions database after creating that database in the next step.
 
 Create these **Status** options:
 
-- `Upcoming`
 - `Learning`
 - `Polishing`
 - `Ready`
 - `Resting`
 - `Dropped`
+- `Upcoming` — optional; use it sparingly for a piece I have deliberately committed to start soon, not as a copy of the public curriculum
 
-Create these **Edition** options:
+Practice Pieces intentionally omits Composer, Album, Order, Difficulty, Edition, Skills, Musicnotes Link, and Public Curriculum. That reusable public information remains on the canonical GitHub page linked from each row.
 
-- `Easy`
-- `Intermediate`
-- `Original`
-- `Marketplace`
+## 3. Create Practice Sessions
 
-Create these **Skills** options:
-
-- `Voicing`
-- `Pedal`
-- `Broken Chords`
-- `Hand Independence`
-- `Rhythm`
-- `Rubato`
-- `Arpeggios`
-- `Waltz`
-- `Color`
-- `Endurance`
-
-If Notion imports a comma-separated Skills cell as plain text, change the property to Multi-select and split the listed values into separate options.
-
-## 4. Create the Repertoire views
-
-Create a table view called **Curriculum**:
-
-- sort `Order` ascending;
-- show `Piece`, `Composer`, `Album`, `Status`, `Difficulty`, `Edition`, `Musicnotes Link`, `Sheet Owned`, `forScore Imported`, and `Next Focus`.
-
-Create a list view called **Current Practice**:
-
-- filter where `Status` is `Learning` or `Polishing`;
-- sort `Order` ascending;
-- show `Piece`, `Composer`, `Status`, `Next Focus`, and `Last Practiced`.
-
-## 5. Create Practice Sessions
-
-Import [`practice-sessions.csv`](practice-sessions.csv) as a second database called **Practice Sessions**. The file contains headers only.
+Import [`practice-sessions.csv`](practice-sessions.csv) as a second database called **Practice Sessions**. This file also contains headers only.
 
 Configure its properties:
 
@@ -110,7 +50,7 @@ Configure its properties:
 |---|---|
 | Session | Title |
 | Date | Date |
-| Pieces | Relation to Repertoire |
+| Pieces | Relation to Practice Pieces |
 | Minutes | Number |
 | Outcome | Select |
 | Key Win | Text |
@@ -118,7 +58,7 @@ Configure its properties:
 | Enjoyment | Number |
 | Energy | Number |
 
-If Notion will not convert the imported `Pieces` text property, create a new Relation property pointing to Repertoire and remove the unused text property. Do not try to encode a relation with copied database IDs.
+If Notion will not convert the imported `Pieces` text property, create a new Relation property pointing to Practice Pieces and remove the unused text property. Enable or rename the reciprocal relation on Practice Pieces as `Practice Sessions`. Do not encode relations with copied database IDs.
 
 Add a `Recording` property manually with type **Files & media**.
 
@@ -129,31 +69,64 @@ Create these **Outcome** options:
 - `Maintenance`
 - `Frustrating`
 
-Create a table view called **Recent Sessions**:
+## 4. Create the useful views
+
+Create a list or table view in Practice Pieces called **Current Practice**:
+
+- filter where `Status` is `Learning` or `Polishing`;
+- sort `Last Practiced` descending;
+- show `Piece`, `Status`, `Next Focus`, `Last Practiced`, `Sheet Owned`, and `forScore Imported`.
+
+Create a table view in Practice Sessions called **Recent Sessions**:
 
 - sort `Date` descending;
 - show `Session`, `Date`, `Pieces`, `Minutes`, `Outcome`, `Key Win`, `Next Step`, `Enjoyment`, and `Energy`.
 
-## 6. Add page templates
+## 5. Add page templates
 
-Create a Repertoire database template from [`piece-page-template.md`](piece-page-template.md). Create a Practice Sessions database template from [`practice-session-template.md`](practice-session-template.md).
+Create a Practice Pieces database template from [`piece-page-template.md`](piece-page-template.md). Create a Practice Sessions database template from [`practice-session-template.md`](practice-session-template.md).
+
+## 6. Add a piece only when beginning it
+
+Do not import the complete curriculum. When I am ready to begin or deliberately try a piece:
+
+1. Read its canonical page in the [public repertoire](../curriculum/repertoire.md).
+2. Acquire or confirm the licensed score through the verified link on that page.
+3. Import the acquired score into forScore.
+4. Create one Practice Pieces row.
+5. Copy only the displayed title and canonical `GitHub Piece` URL.
+6. Set `Status` to `Learning`.
+7. Set `Started` and write one concrete `Next Focus`.
+
+Track ownership, import state, progress, dates, recordings, and personal conclusions privately. Return to GitHub for the current album, order, difficulty, edition, skills, rationale, public guidance, and score verification.
+
+A private experiment may be added without a GitHub link when it has not entered the public curriculum.
 
 ## 7. Add dashboard navigation
 
-On the Piano Journey page, add links to:
+On the Piano Journey home page, add links to:
 
-- Curriculum;
 - Current Practice;
-- Recent Sessions; and
+- Recent Sessions;
+- the [public GitHub repertoire](../curriculum/repertoire.md); and
 - a button or shortcut for a new practice session.
 
 ## 8. Start playing
 
-The seed marks **Gymnopédie No. 1** as `Learning`. If you prefer another starting point, mark that piece `Learning` and return Gymnopédie to `Upcoming`.
+Open the chosen canonical GitHub page, acquire its linked score, download the purchase through forScore's [Musicnotes integration](https://forscore.co/kb/musicnotes/), and play before refining every field or view.
 
-1. Open the verified [Gymnopédie No. 1 piano solo on Musicnotes](https://www.musicnotes.com/sheetmusic/erik-satie/gymnop%C3%A9die-no-1/MN0082159), or the linked score for your chosen active piece.
-2. Purchase it or confirm that it is already in your Musicnotes account.
-3. In forScore, open **Tools → Services → Musicnotes**, sign in, and download the purchase. The [official forScore instructions](https://forscore.co/kb/musicnotes/) describe this workflow.
-4. Open the score and play.
+The shortest path from setup to sound is the correct path.
 
-Do this before polishing every field or view. The shortest path from setup to sound is the correct path.
+## Migrating from the earlier Repertoire seed
+
+If I previously imported the full-curriculum seed, I can simplify it without losing private history:
+
+1. Rename the `Repertoire` database to `Practice Pieces`.
+2. Keep rows I have actually started, practiced, or deliberately tried.
+3. Decide manually whether to remove untouched catalogue-only rows; no script should delete private data.
+4. Keep personal status, dates, ownership, forScore state, ratings, next focus, notes, recordings, and session relations.
+5. Keep or add the canonical `GitHub Piece` link for public curriculum entries.
+6. Remove Composer, Album, Order, Difficulty, Edition, Skills, Musicnotes Link, and Public Curriculum from the private database.
+7. Point the Practice Sessions `Pieces` relation to Practice Pieces and preserve the existing session history.
+
+Future public reorders and metadata changes require no private migration. The linked GitHub page remains current.
