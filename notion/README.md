@@ -1,6 +1,6 @@
 # Private Notion companion
 
-I use Notion as my private travel journal for Piano Journey. GitHub publishes the complete map; Notion records what happens only after I start walking a particular part of it.
+I use Notion as my private travel journal for The Lyrical Piano Path. GitHub publishes the complete map; Notion records what happens only after I start walking a particular part of it.
 
 My **Practice Pieces** database contains pieces I have actually begun or deliberately tried. It does not mirror the public curriculum. Composer, album, order, public difficulty, edition, skills, score links, verification, rationale, and generally useful guidance remain on the linked canonical GitHub page.
 
@@ -25,7 +25,7 @@ GitHub owns public facts. Practice Pieces owns my current personal state. Practi
 
 ### 1. Create the private home page
 
-Create a private Notion page called **Piano Journey**. Keep it private unless I deliberately choose to share it.
+Create a private Notion page called **The Lyrical Piano Path**. Keep it private unless I deliberately choose to share it.
 
 ### 2. Create Practice Pieces
 
@@ -124,7 +124,7 @@ A private experiment may be added without a GitHub link. It begins as `Learning`
 
 ### 7. Add dashboard navigation and play
 
-On the Piano Journey home page, add links to Current Practice, Recent Sessions, [the public curriculum](../CURRICULUM.md), and a button or shortcut for a new practice session.
+On **The Lyrical Piano Path** home page, add links to Current Practice, Recent Sessions, [the public curriculum](../CURRICULUM.md), and a button or shortcut for a new practice session.
 
 Then open the chosen score and play before refining every field or view. The shortest path from setup to sound is the correct path.
 

@@ -1,4 +1,4 @@
-# Using ChatGPT with Piano Journey
+# Using ChatGPT with The Lyrical Piano Path
 
 I use ChatGPT to shorten the distance between a question and the next useful stretch of playing. It can help me interpret my experience, research repertoire, and maintain continuity, but it should not turn practice into a planning project.
 
