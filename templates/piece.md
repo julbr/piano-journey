@@ -12,9 +12,9 @@ verified_on: "YYYY-MM-DD"
 
 # Piece title
 
-## Why it belongs
+## Why I chose this piece
 
-Explain why this piece fits the project's taste and why it earns this place in the journey.
+For an accepted piece, write this section in my voice: explain why I connect with the music and why I gave it this place in the journey. For a proposal, explain why you believe the piece fits my taste; I'll finalize the section if I include it.
 
 ## Musical and technical focus
 
@@ -31,7 +31,7 @@ Explain why this piece fits the project's taste and why it earns this place in t
 ## Score access
 
 - **Musicnotes:** Add a direct link to the exact score or arrangement.
-- **Subscription access:** State how availability through the maintainer's Musicnotes subscription was verified.
+- **Subscription access:** State how you verified that the exact score is available through my Musicnotes subscription.
 - **forScore Pro:** State how import or use was verified.
 - **Verified:** YYYY-MM-DD
 

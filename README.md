@@ -1,24 +1,30 @@
 # Piano Journey
 
-Piano Journey is an intentionally opinionated, repertoire-first path for learning piano through beautiful music.
+This is my opinionated, repertoire-first piano curriculum.
 
-This is not a comprehensive syllabus and it is not trying to satisfy every pianist. It reflects one pianist's taste and learning philosophy: technique is developed in service of music worth loving and revisiting. If that taste overlaps with yours, welcome. If it does not, no worries—this project is not meant to be everything for everyone.
+I'm an out-of-practice intermediate pianist who wants to return to playing regularly, enjoy the process, and gradually build toward the music I most want to play. I'm far more motivated by mastering beautiful pieces than by following a generic examination syllabus or working through exercises with no immediate musical reward.
+
+"Beautiful" is intentionally subjective here. This curriculum reflects my own taste: melodic, lyrical, atmospheric, and emotionally expressive piano music, including Chopin, Ravel, Debussy, Yann Tiersen, Philip Glass, Sofiane Pamart, and composers in a similar musical world.
+
+I'm publishing the curriculum in case it is useful to other pianists whose taste overlaps with mine. It is not intended to be comprehensive, objective, or suitable for everyone. If another path speaks to you more strongly, that is not a problem—this repository is simply the path I want to follow.
+
+Feedback and suggestions are welcome. I may adopt them when they make this particular journey better, but I'm not trying to turn the curriculum into a consensus-driven or all-purpose syllabus.
 
 ## What guides the journey
 
-- Beautiful repertoire is the main source of motivation.
-- Technique is introduced when the music calls for it.
-- Pieces are ordered deliberately, not simply collected.
-- Musical depth matters more than racing through levels.
-- Recommendations must be practical to obtain and use legally.
+- Repertoire I find beautiful is my main source of motivation.
+- I introduce technique when the music calls for it.
+- I order pieces deliberately rather than simply collecting them.
+- I value musical depth more than racing through levels.
+- I only recommend scores I can obtain and use legally.
 
 The fuller rationale lives in [PHILOSOPHY.md](PHILOSOPHY.md).
 
 ## Sheet-music access
 
-This repository contains commentary, links, and metadata—not copyrighted scores.
+This repository contains my commentary, links, and metadata—not copyrighted scores.
 
-Every recommended piece must include a direct link to a lawful score on Musicnotes, confirmation that it is available through the maintainer's Musicnotes subscription, and a note confirming that the score can be used in forScore Pro. Availability is verified before a recommendation is added and dated so later readers know when it was checked.
+For every recommended piece, I include a direct link to a lawful score on Musicnotes, confirm that it is available through my Musicnotes subscription, and note that I can use the score in forScore Pro. I date each check so readers know when availability was last verified.
 
 ## Repository map
 
@@ -32,11 +38,11 @@ Every recommended piece must include a direct link to a lawful score on Musicnot
 
 ## Project status
 
-The repository is in its initial scaffolding stage. The curriculum and repertoire will be added incrementally, with each entry checked against the project's philosophy and sheet-access requirements.
+The repository is in its initial scaffolding stage. I'll add the curriculum and repertoire incrementally, checking every entry against my philosophy and sheet-access requirements.
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing a change. Suggestions are welcome, but inclusion is ultimately a curatorial decision rather than a vote.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing a change. I welcome suggestions, but inclusion is ultimately my curatorial decision rather than a vote. If your taste differs substantially from mine, you're also welcome to fork the repository and shape a journey of your own.
 
 ## License
 

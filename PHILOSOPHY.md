@@ -1,43 +1,45 @@
 # Philosophy
 
-## An opinionated journey
+## My opinionated journey
 
-Piano Journey is a personal curriculum, not a universal one. It is built around a specific musical taste and a specific answer to a practical question: what is the most satisfying path toward playing the music I love beautifully?
+Piano Journey is my personal curriculum, not a universal one. I built it around my musical taste and my answer to a practical question: what is the most satisfying path toward playing the music I love beautifully?
 
-That subjectivity is a feature. A curriculum shaped by taste can make clearer choices than one designed to offend no one. Pianists who share that taste may find a useful path here; others should feel entirely free to choose a different one.
+That subjectivity is a feature. By shaping the curriculum around my taste, I can make clearer choices than I could if I were trying to offend no one. Pianists who share my taste may find a useful path here; others should feel entirely free to choose a different one.
 
 ## Repertoire first
 
-Music is not the reward handed out after technique has been mastered. Music is the reason to build technique in the first place.
+I don't see music as the reward handed out after technique has been mastered. Music is my reason to build technique in the first place.
 
-The journey therefore begins with repertoire worth caring about. Scales, exercises, theory, ear training, and focused drills remain valuable, but they appear in response to musical needs: a voicing problem, an unfamiliar texture, a difficult leap, a new rhythmic language, or a sound the pianist cannot yet produce reliably.
+I therefore begin with repertoire I care about. Scales, exercises, theory, ear training, and focused drills remain valuable, but I bring them in response to musical needs: a voicing problem, an unfamiliar texture, a difficult leap, a new rhythmic language, or a sound I cannot yet produce reliably.
 
 ## Beauty as a source of discipline
 
-A loved piece invites repetition. Repetition creates familiarity; familiarity makes finer listening possible; finer listening exposes the next technical and musical problem. Intrinsic motivation is not a shortcut around disciplined practice—it is what can sustain that discipline over years.
+A piece I love invites repetition. Repetition creates familiarity; familiarity makes finer listening possible; finer listening exposes the next technical and musical problem. I don't see intrinsic motivation as a shortcut around disciplined practice—it is what can sustain that discipline over years.
 
 ## Sequence matters
 
-This is a path, not a playlist. Each recommendation should have a reason for appearing where it does. A piece may prepare a texture, gesture, listening skill, or interpretive challenge that returns later in a more demanding form.
+I'm building a path, not a playlist. Each recommendation should have a reason for appearing where it does. A piece may prepare a texture, gesture, listening skill, or interpretive challenge that returns later in a more demanding form.
 
-Difficulty labels are useful but incomplete. The ordering also considers musical maturity, independence of voices, control of color, rhythmic stability, endurance, reading demands, and how naturally one work prepares the next.
+I find difficulty labels useful but incomplete. My ordering also considers musical maturity, independence of voices, control of color, rhythmic stability, endurance, reading demands, and how naturally one work prepares the next.
 
 ## Depth before accumulation
 
-Finishing more pieces is not automatically progress. A smaller repertoire played with attention, control, imagination, and personal conviction can teach more than a long list hurriedly checked off.
+I don't consider finishing more pieces automatically equivalent to progress. A smaller repertoire played with attention, control, imagination, and personal conviction can teach me more than a long list hurriedly checked off.
 
-The curriculum should leave room to polish, revisit, record, perform, and change one's mind.
+I want the curriculum to leave room to polish, revisit, record, perform, and change my mind.
 
 ## Curation, not consensus
 
-Suggestions and corrections are welcome. Inclusion, however, is a curatorial judgment. Popularity, exam placement, historical importance, or pedagogical reputation may inform a decision, but none of them alone requires a work to be included.
+I welcome suggestions and corrections. Inclusion, however, remains my curatorial judgment. Popularity, exam placement, historical importance, or pedagogical reputation may inform my decision, but none of them alone requires me to include a work.
 
-The central test remains simple: does this music belong on this particular journey, and does it earn its place in the sequence?
+Excellent music may still be excluded because I don't connect with it, it disrupts the progression, it duplicates another piece's purpose, its available edition is poor, or it simply doesn't belong in the musical world I want to inhabit.
+
+The central test remains simple: does this music belong on my journey, and does it earn its place in the sequence? Broadening the project toward every style is not automatically a goal. Pianists with substantially different tastes are welcome to fork the repository and curate a different path.
 
 ## Legal and practical access
 
-The project links to lawful sheet-music sources and never republishes copyrighted scores. A recommendation is only useful if the intended pianist can obtain the music and use it in their actual practice setup. Each piece must therefore have a direct score link verified against the maintainer's Musicnotes subscription and confirmed usability in forScore Pro before it enters the curriculum.
+I link to lawful sheet-music sources and never republish copyrighted scores. A recommendation is only useful to me if I can obtain the music and use it in my actual practice setup. Before a piece enters the curriculum, I therefore verify its direct score link against my Musicnotes subscription and confirm that I can use it in forScore Pro.
 
 ## A living document
 
-Taste develops. Playing reveals things that research cannot. The curriculum may change as pieces are learned, compared, and lived with. Revisions should preserve the project's point of view while making the path more honest, coherent, and musically rewarding.
+My taste will develop, and playing will reveal things that research cannot. I expect the curriculum to change as I learn, compare, and live with these pieces. My revisions should preserve the project's point of view while making the path more honest, coherent, and musically rewarding.

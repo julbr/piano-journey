@@ -1,26 +1,30 @@
 # Contributing
 
-Thank you for helping improve Piano Journey. This is an intentionally personal and opinionated curriculum, so a thoughtful suggestion may still fall outside its musical direction.
+Thank you for helping me improve Piano Journey. I welcome feedback, corrections, and suggestions, but this remains an intentionally personal and opinionated curriculum. A thoughtful suggestion may still fall outside the musical direction I want to follow.
+
+Suggestions are welcome. Broadening the project is not automatically the goal.
 
 ## Before proposing a change
 
 1. Read [PHILOSOPHY.md](PHILOSOPHY.md).
 2. Search the repository for an existing entry or discussion.
-3. Explain how the proposal strengthens the sequence—not only why the music is good.
+3. Explain how the proposal strengthens this particular sequence—not only why the music is good.
 4. For repertoire changes, verify legal sheet access as described below.
 
 ## Proposing repertoire
 
 Start from [`templates/piece.md`](templates/piece.md). A proposal should explain:
 
-- why the piece fits this particular journey;
+- why the piece fits my taste and this particular journey;
 - the skills and musical ideas it develops;
 - what should precede and follow it;
 - any edition, arrangement, or version distinctions;
-- a direct Musicnotes link to the exact score and confirmation that it is available through the maintainer's subscription; and
+- a direct Musicnotes link to the exact score and confirmation that it is available through my subscription; and
 - confirmation that the score can be imported into or used in forScore Pro.
 
 Do not add a piece with an unverified or generic search-results link. Note any regional or subscription limitation you encounter.
+
+A technically excellent piece may still be excluded because I don't love it, it disrupts the progression, it duplicates another piece's purpose, its available edition is poor, or it simply doesn't belong in the musical world I want to inhabit. Contributors should not expect the curriculum to expand toward every style. If your taste differs substantially from mine, you are welcome to fork the repository and curate your own path.
 
 ## Copyright
 
