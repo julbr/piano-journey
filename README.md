@@ -39,7 +39,6 @@ The [`notion/`](notion/) directory contains a deliberately small, reusable journ
 - [Current repertoire](curriculum/repertoire.md) — the generated public sequence and direct score links
 - [`curriculum/`](curriculum/) — the ordered learning path
 - [`pieces/`](pieces/) — the canonical metadata and notes for individual works
-- [`composers/`](composers/) — composer guides and repertoire context
 - [`albums/`](albums/) — album-level guides and collections
 - [`exports/`](exports/) — generated machine-readable views of the public catalogue
 - [`notion/`](notion/) — reusable seed and operating guide for a private practice journal
