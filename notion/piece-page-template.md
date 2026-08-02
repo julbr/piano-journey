@@ -1,7 +1,3 @@
-## Next focus
-
-Name the one concrete musical or technical result I want from the next session.
-
 ## Practice discoveries
 
 Record durable conclusions that should influence future practice.
@@ -26,4 +22,4 @@ Keep links or private recordings that help me evaluate progress. Do not copy pri
 
 Record what the piece feels like to learn and whether I still want it in my active practice life.
 
-Measure-specific annotations normally belong in forScore. Durable conclusions that should survive beyond one session belong on this private Notion page.
+`Next Focus` is the canonical database property, so it is deliberately not repeated in the page body. Measure-specific annotations normally belong in forScore. Durable conclusions that should survive beyond one session belong on this private Notion page.

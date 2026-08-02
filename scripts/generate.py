@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""Generate public indexes and exports from canonical Markdown."""
+"""Generate and validate public curriculum artifacts from canonical Markdown."""
 
 from __future__ import annotations
 
 import argparse
 import csv
-import io
 import json
 import re
 import sys
@@ -18,11 +17,10 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 PIECES_DIR = ROOT / "pieces"
 ALBUMS_DIR = ROOT / "albums"
-PUBLIC_CATALOG_CSV = ROOT / "exports" / "public-catalog.csv"
 PRACTICE_PIECES_CSV = ROOT / "notion" / "practice-pieces.csv"
+PRACTICE_SESSIONS_CSV = ROOT / "notion" / "practice-sessions.csv"
 LEGACY_NOTION_CATALOG_CSV = ROOT / "notion" / "repertoire.csv"
-CURRICULUM_MD = ROOT / "curriculum" / "repertoire.md"
-GITHUB_BLOB_ROOT = "https://github.com/julbr/piano-journey/blob/main"
+CURRICULUM_MD = ROOT / "CURRICULUM.md"
 FORSCORE_MUSICNOTES_URL = "https://forscore.co/kb/musicnotes/"
 
 GENERATED_SCORE_START = "<!-- BEGIN GENERATED SCORE ACCESS -->"
@@ -45,20 +43,6 @@ ALLOWED_SKILLS = {
     "Voicing",
     "Waltz",
 }
-PUBLIC_CATALOG_COLUMNS = [
-    "Piece",
-    "Composer",
-    "Album",
-    "Order",
-    "Difficulty",
-    "Edition",
-    "Skills",
-    "Musicnotes Link",
-    "GitHub Piece",
-    "Musicnotes Pro Credit Eligible",
-    "forScore Import Verified",
-    "Verified On",
-]
 PRACTICE_PIECES_COLUMNS = [
     "Piece",
     "GitHub Piece",
@@ -71,6 +55,18 @@ PRACTICE_PIECES_COLUMNS = [
     "Favorite",
     "Next Focus",
 ]
+PRACTICE_SESSIONS_COLUMNS = [
+    "Session",
+    "Date",
+    "Pieces",
+    "Minutes",
+    "Outcome",
+    "Key Win",
+    "Next Step",
+    "Enjoyment",
+    "Energy",
+]
+LOCAL_MARKDOWN_LINK = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
 
 
 class SourceError(ValueError):
@@ -270,60 +266,62 @@ def render_document(path: Path, body: str) -> str:
 
 def render_score_access(piece: Piece) -> str:
     return (
-        f"- **Musicnotes:** [{piece.title} ({piece.musicnotes_sku})]({piece.musicnotes_url})\n"
-        "- **Musicnotes subscription:** Verified as eligible for a Musicnotes Pro Credit.\n"
-        f"- **forScore Pro:** Verified for download through forScore's "
-        f"[Musicnotes service integration]({FORSCORE_MUSICNOTES_URL}) after acquisition.\n"
-        f"- **Verified:** {piece.verified_on}"
+        f"- **Exact Musicnotes listing:** [Musicnotes {piece.musicnotes_sku}]({piece.musicnotes_url})\n"
+        "- **Pro Credit eligibility:** Verified as eligible for a Musicnotes Pro Credit. "
+        "This does not imply unlimited subscription access.\n"
+        f"- **forScore import:** Verified that the acquired score can be imported through "
+        f"[forScore's Musicnotes integration]({FORSCORE_MUSICNOTES_URL}).\n"
+        f"- **Verified on:** {piece.verified_on}"
     )
-
-
-def render_public_catalog_csv(pieces: list[Piece], albums: dict[str, Album]) -> str:
-    output = io.StringIO(newline="")
-    writer = csv.DictWriter(output, fieldnames=PUBLIC_CATALOG_COLUMNS, lineterminator="\n")
-    writer.writeheader()
-    for piece in pieces:
-        difficulty = f"{piece.difficulty:g}" if isinstance(piece.difficulty, float) else str(piece.difficulty)
-        writer.writerow(
-            {
-                "Piece": piece.title,
-                "Composer": piece.composer,
-                "Album": albums[piece.album].title,
-                "Order": piece.order,
-                "Difficulty": difficulty,
-                "Edition": piece.edition,
-                "Skills": ", ".join(piece.skills),
-                "Musicnotes Link": piece.musicnotes_url,
-                "GitHub Piece": f"{GITHUB_BLOB_ROOT}/pieces/{piece.slug}.md",
-                "Musicnotes Pro Credit Eligible": "TRUE",
-                "forScore Import Verified": "TRUE",
-                "Verified On": piece.verified_on,
-            }
-        )
-    return output.getvalue()
 
 
 def validate_static_notion_seed() -> None:
     if LEGACY_NOTION_CATALOG_CSV.exists():
         raise SourceError(
-            "notion/repertoire.csv is obsolete; the generated catalogue belongs in "
-            "exports/public-catalog.csv"
+            "notion/repertoire.csv is obsolete; the private journal starts from the "
+            "headers-only notion/practice-pieces.csv seed"
         )
-    if not PRACTICE_PIECES_CSV.exists():
-        raise SourceError("notion/practice-pieces.csv is missing")
+    validate_headers_only_csv(PRACTICE_PIECES_CSV, PRACTICE_PIECES_COLUMNS)
+    validate_headers_only_csv(PRACTICE_SESSIONS_CSV, PRACTICE_SESSIONS_COLUMNS)
 
-    with PRACTICE_PIECES_CSV.open(encoding="utf-8", newline="") as handle:
+
+def validate_headers_only_csv(path: Path, columns: list[str]) -> None:
+    if not path.exists():
+        raise SourceError(f"{relative(path)} is missing")
+    with path.open(encoding="utf-8", newline="") as handle:
         rows = list(csv.reader(handle))
-    if rows != [PRACTICE_PIECES_COLUMNS]:
+    if rows != [columns]:
         raise SourceError(
-            "notion/practice-pieces.csv must contain exactly the documented header row "
+            f"{relative(path)} must contain exactly the documented header row "
             "and no catalogue data"
         )
 
 
+def validate_local_markdown_links() -> None:
+    broken: list[str] = []
+    for path in sorted(ROOT.rglob("*.md")):
+        if ".git" in path.parts:
+            continue
+        for match in LOCAL_MARKDOWN_LINK.finditer(path.read_text(encoding="utf-8")):
+            target = match.group(1).strip()
+            if not target or target.startswith("#") or re.match(r"^[a-z][a-z0-9+.-]*:", target, re.I):
+                continue
+            target = target.split("#", 1)[0]
+            resolved = (path.parent / target).resolve()
+            try:
+                resolved.relative_to(ROOT)
+            except ValueError:
+                broken.append(f"{relative(path)} -> {target} (outside repository)")
+                continue
+            if not resolved.exists():
+                broken.append(f"{relative(path)} -> {target}")
+    if broken:
+        raise SourceError("broken local Markdown links:\n  - " + "\n  - ".join(broken))
+
+
 def render_curriculum(pieces: list[Piece], albums: dict[str, Album]) -> str:
     lines = [
-        "# Repertoire",
+        "# Curriculum",
         "",
         "<!-- Generated by scripts/generate.py from pieces/*.md and albums/*.md. Do not edit directly. -->",
         "",
@@ -335,8 +333,8 @@ def render_curriculum(pieces: list[Piece], albums: dict[str, Album]) -> str:
     for piece in pieces:
         difficulty = f"{piece.difficulty:g}" if isinstance(piece.difficulty, float) else str(piece.difficulty)
         lines.append(
-            f"| {piece.order} | [{escape_table(albums[piece.album].title)}](../albums/{piece.album}.md) "
-            f"| [{escape_table(piece.title)}](../pieces/{piece.slug}.md) "
+            f"| {piece.order} | [{escape_table(albums[piece.album].title)}](albums/{piece.album}.md) "
+            f"| [{escape_table(piece.title)}](pieces/{piece.slug}.md) "
             f"| {escape_table(piece.composer)} | {difficulty} | {piece.edition} "
             f"| {escape_table(', '.join(piece.skills))} "
             f"| [Musicnotes]({piece.musicnotes_url}) |"
@@ -371,7 +369,6 @@ def relative(path: Path) -> str:
 
 def collect_outputs(pieces: list[Piece], albums: dict[str, Album]) -> dict[Path, str]:
     outputs: dict[Path, str] = {
-        PUBLIC_CATALOG_CSV: render_public_catalog_csv(pieces, albums),
         CURRICULUM_MD: render_curriculum(pieces, albums),
     }
     for piece in pieces:
@@ -432,6 +429,8 @@ def main() -> int:
         albums = load_albums()
         pieces = load_pieces(albums)
         stale = apply_outputs(collect_outputs(pieces, albums), args.check)
+        if not (args.check and stale):
+            validate_local_markdown_links()
     except SourceError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1

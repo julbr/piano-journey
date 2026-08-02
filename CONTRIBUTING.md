@@ -19,10 +19,10 @@ Start from [`templates/piece.md`](templates/piece.md). A proposal should explain
 - the skills and musical ideas it develops;
 - what should precede and follow it;
 - any edition, arrangement, or version distinctions;
-- a direct Musicnotes link to the exact score and confirmation that it is available through my subscription; and
-- confirmation that the score can be imported into or used in forScore Pro.
+- a direct Musicnotes link to the exact listing and confirmation of whether it is eligible for a Musicnotes Pro Credit; and
+- confirmation that the acquired score can be imported into forScore through its Musicnotes integration.
 
-Do not add a piece with an unverified or generic search-results link. Note any regional or subscription limitation you encounter.
+Do not add a piece with an unverified or generic search-results link. Pro Credit eligibility does not mean a subscription provides unlimited catalogue access. Note any regional, purchase, or eligibility limitation you encounter.
 
 A technically excellent piece may still be excluded because I don't love it, it disrupts the progression, it duplicates another piece's purpose, its available edition is poor, or it simply doesn't belong in the musical world I want to inhabit. Contributors should not expect the curriculum to expand toward every style. If your taste differs substantially from mine, you are welcome to fork the repository and curate your own path.
 
@@ -34,8 +34,7 @@ Published piece filenames are stable permalinks. If a displayed title needs corr
 
 Do not edit these derived sections or files directly:
 
-- `exports/public-catalog.csv`;
-- `curriculum/repertoire.md`;
+- `CURRICULUM.md`;
 - content between `BEGIN GENERATED` and `END GENERATED` markers on piece and album pages.
 
 After adding or changing a piece or album, run:
@@ -45,7 +44,7 @@ python3 scripts/generate.py
 python3 scripts/generate.py --check
 ```
 
-The first command updates every derived public artifact. The second is the same validation used by continuous integration. It checks the schema, unique consecutive order, supported editions and skills, a direct Musicnotes URL with an embedded SKU, dated access verification, the static Practice Pieces seed, and byte-for-byte freshness of every generated output.
+The first command updates every derived public artifact. The second is the same validation used by continuous integration. It checks the schema, unique consecutive order, supported editions and skills, a direct Musicnotes URL with an embedded SKU, dated access verification, both static headers-only Notion seeds, local Markdown links, and byte-for-byte freshness of every generated output.
 
 `notion/practice-pieces.csv` is intentionally a static, headers-only setup file. Do not populate it from the catalogue. Adding or reordering public repertoire requires no corresponding Notion change; a private Practice Pieces row is created only when I actually begin or deliberately try something.
 

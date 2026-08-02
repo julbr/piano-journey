@@ -39,7 +39,7 @@ For an accepted piece, write this section in my voice: explain why I connect wit
 <!-- BEGIN GENERATED SCORE ACCESS -->
 <!-- END GENERATED SCORE ACCESS -->
 
-The generator fills this section from the front matter. Before changing both verification fields to `true`, confirm that the direct listing is eligible for a Musicnotes Pro Credit and that an acquired score can be downloaded through forScore's Musicnotes integration.
+The generator fills this section from the front matter. Before changing both verification fields to `true`, verify the exact listing and arrangement, confirm whether it is eligible for a Musicnotes Pro Credit, and confirm that the acquired score can be imported through forScore's Musicnotes integration. Pro Credit eligibility is not unlimited subscription access.
 
 ## Edition notes
 

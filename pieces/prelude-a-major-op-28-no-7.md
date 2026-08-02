@@ -37,10 +37,10 @@ I love how much Chopin says here in such a small space. It gives me an early enc
 ## Score access
 
 <!-- BEGIN GENERATED SCORE ACCESS -->
-- **Musicnotes:** [Prelude in A major, Op. 28 No. 7 (MN0082265)](https://www.musicnotes.com/sheetmusic/frederic-francois-chopin/prelude-no-7-in-a-major-op-28/MN0082265)
-- **Musicnotes subscription:** Verified as eligible for a Musicnotes Pro Credit.
-- **forScore Pro:** Verified for download through forScore's [Musicnotes service integration](https://forscore.co/kb/musicnotes/) after acquisition.
-- **Verified:** 2026-08-02
+- **Exact Musicnotes listing:** [Musicnotes MN0082265](https://www.musicnotes.com/sheetmusic/frederic-francois-chopin/prelude-no-7-in-a-major-op-28/MN0082265)
+- **Pro Credit eligibility:** Verified as eligible for a Musicnotes Pro Credit. This does not imply unlimited subscription access.
+- **forScore import:** Verified that the acquired score can be imported through [forScore's Musicnotes integration](https://forscore.co/kb/musicnotes/).
+- **Verified on:** 2026-08-02
 <!-- END GENERATED SCORE ACCESS -->
 
 ## Edition notes
