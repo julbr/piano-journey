@@ -1,16 +1,22 @@
 ---
-title: ""
-composer: ""
-arranger: ""
-curriculum_stage: ""
-status: proposed
-musicnotes_url: ""
-musicnotes_subscription_verified: false
-forscore_pro_verified: false
-verified_on: "YYYY-MM-DD"
+{
+  "schema_version": 1,
+  "title": "Piece title",
+  "composer": "Composer name",
+  "album": "00-homecoming",
+  "order": 1,
+  "difficulty": 1,
+  "edition": "Original",
+  "skills": ["Voicing", "Pedal"],
+  "musicnotes_url": "https://www.musicnotes.com/sheetmusic/.../MN0000000",
+  "musicnotes_pro_credit_eligible": false,
+  "forscore_musicnotes_import_verified": false,
+  "verified_on": "YYYY-MM-DD"
+}
 ---
 
-# Piece title
+<!-- BEGIN GENERATED TITLE -->
+<!-- END GENERATED TITLE -->
 
 ## Why I chose this piece
 
@@ -30,10 +36,10 @@ For an accepted piece, write this section in my voice: explain why I connect wit
 
 ## Score access
 
-- **Musicnotes:** Add a direct link to the exact score or arrangement.
-- **Subscription access:** State how you verified that the exact score is available through my Musicnotes subscription.
-- **forScore Pro:** State how import or use was verified.
-- **Verified:** YYYY-MM-DD
+<!-- BEGIN GENERATED SCORE ACCESS -->
+<!-- END GENERATED SCORE ACCESS -->
+
+The generator fills this section from the front matter. Before changing both verification fields to `true`, confirm that the direct listing is eligible for a Musicnotes Pro Credit and that an acquired score can be downloaded through forScore's Musicnotes integration.
 
 ## Edition notes
 
