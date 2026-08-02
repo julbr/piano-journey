@@ -2,7 +2,7 @@
 
 ## My opinionated journey
 
-Piano Journey is my personal curriculum, not a universal one. I built it around my musical taste and my answer to a practical question: what is the most satisfying path toward playing the music I love beautifully?
+The Lyrical Piano Path is my personal curriculum, not a universal one. I built it around my musical taste and my answer to a practical question: what is the most satisfying path toward playing the music I love beautifully?
 
 That subjectivity is a feature. By shaping the curriculum around my taste, I can make clearer choices than I could if I were trying to offend no one. Pianists who share my taste may find a useful path here; others should feel entirely free to choose a different one.
 

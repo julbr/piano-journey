@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping me improve Piano Journey. I welcome feedback, corrections, and suggestions, but this remains an intentionally personal and opinionated curriculum. A thoughtful suggestion may still fall outside the musical direction I want to follow.
+Thank you for helping me improve The Lyrical Piano Path. I welcome feedback, corrections, and suggestions, but this remains an intentionally personal and opinionated curriculum. A thoughtful suggestion may still fall outside the musical direction I want to follow.
 
 Suggestions are welcome. Broadening the project is not automatically the goal.
 

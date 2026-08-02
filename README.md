@@ -1,4 +1,6 @@
-# Piano Journey
+# The Lyrical Piano Path
+
+*A repertoire-first curriculum for returning pianists*
 
 This is my opinionated, repertoire-first piano curriculum.
 
@@ -38,7 +40,7 @@ A subscription or credit program may reduce a purchase price, but catalogue avai
 
 GitHub is my published map, Notion is my private travel journal, score libraries and shops supply the music, and forScore is my music stand. My Notion workspace contains only pieces I have begun or deliberately tried, so it does not mirror the public catalogue. The [`notion/`](notion/) directory is a small, reusable journal seed without my private notes.
 
-## Using ChatGPT with Piano Journey
+## Using ChatGPT with The Lyrical Piano Path
 
 I use ChatGPT as a practice coach and research partner: to choose today's focus, log what happened, diagnose a difficult texture, place a proposed piece in the progression, find bridge repertoire that suits my taste, and compare lawful score editions. [CHATGPT.md](CHATGPT.md) explains the workflow and includes ready-to-use prompts.
 
