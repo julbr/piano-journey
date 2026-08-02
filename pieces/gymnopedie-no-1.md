@@ -1,6 +1,6 @@
 ---
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "title": "Gymnopédie No. 1",
   "composer": "Erik Satie",
   "album": "00-homecoming",
@@ -8,10 +8,33 @@
   "difficulty": 1.5,
   "edition": "Original",
   "skills": ["Voicing", "Pedal"],
-  "musicnotes_url": "https://www.musicnotes.com/sheetmusic/erik-satie/gymnop%C3%A9die-no-1/MN0082159",
-  "musicnotes_pro_credit_eligible": true,
-  "forscore_musicnotes_import_verified": true,
-  "verified_on": "2026-08-02"
+  "copyright_status": "Public domain",
+  "score_sources": [
+    {
+      "provider": "Mutopia Project",
+      "url": "https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_1/gymnopedie_1-a4.pdf",
+      "source_page_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=37",
+      "access": "Free",
+      "edition": "Original piano solo; Mutopia typeset from the Dover edition",
+      "legal_status": "Public-domain score and typeset",
+      "format": "A4 PDF",
+      "forscore_import": "direct standard-PDF import from Safari or Files",
+      "forscore_import_verified": true,
+      "verified_on": "2026-08-02"
+    },
+    {
+      "provider": "Musicnotes",
+      "url": "https://www.musicnotes.com/sheetmusic/erik-satie/gymnop%C3%A9die-no-1/MN0082159",
+      "access": "Paid",
+      "edition": "Musicnotes Edition instrumental solo in D major (original published key)",
+      "legal_status": "Licensed commercial edition",
+      "format": "Standard PDF through Musicnotes integration",
+      "forscore_import": "download through forScore's Musicnotes service",
+      "forscore_import_verified": true,
+      "musicnotes_pro_credit_eligible": true,
+      "verified_on": "2026-08-02"
+    }
+  ]
 }
 ---
 <!-- BEGIN GENERATED TITLE -->
@@ -37,9 +60,24 @@ I chose this as my first return piece because its stillness makes listening the 
 ## Score access
 
 <!-- BEGIN GENERATED SCORE ACCESS -->
-- **Exact Musicnotes listing:** [Musicnotes MN0082159](https://www.musicnotes.com/sheetmusic/erik-satie/gymnop%C3%A9die-no-1/MN0082159)
-- **Pro Credit eligibility:** Verified as eligible for a Musicnotes Pro Credit. This does not imply unlimited subscription access.
-- **forScore import:** Verified that the acquired score can be imported through [forScore's Musicnotes integration](https://forscore.co/kb/musicnotes/).
+### Primary: Mutopia Project (free)
+
+- **Exact score:** [Download A4 PDF](https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_1/gymnopedie_1-a4.pdf)
+- **Edition or arrangement:** Original piano solo; Mutopia typeset from the Dover edition
+- **Legal access:** Public-domain score and typeset
+- **Format:** A4 PDF
+- **forScore:** Verified import path: direct standard-PDF import from Safari or Files. See [forScore's import guidance](https://forscore.co/documentation/adding-files/).
+- **Source record:** [Mutopia Project edition details](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=37)
+- **Verified on:** 2026-08-02
+
+### Alternative: Musicnotes (paid)
+
+- **Exact score:** [Musicnotes MN0082159](https://www.musicnotes.com/sheetmusic/erik-satie/gymnop%C3%A9die-no-1/MN0082159)
+- **Edition or arrangement:** Musicnotes Edition instrumental solo in D major (original published key)
+- **Legal access:** Licensed commercial edition
+- **Format:** Standard PDF through Musicnotes integration
+- **forScore:** Verified import path: download through forScore's Musicnotes service. See [forScore's import guidance](https://forscore.co/kb/musicnotes/).
+- **Pro Credit eligibility:** Verified as eligible. This does not imply unlimited subscription access to the Musicnotes catalogue.
 - **Verified on:** 2026-08-02
 <!-- END GENERATED SCORE ACCESS -->
 
