@@ -26,6 +26,27 @@ Do not add a piece with an unverified or generic search-results link. Note any r
 
 A technically excellent piece may still be excluded because I don't love it, it disrupts the progression, it duplicates another piece's purpose, its available edition is poor, or it simply doesn't belong in the musical world I want to inhabit. Contributors should not expect the curriculum to expand toward every style. If your taste differs substantially from mine, you are welcome to fork the repository and curate your own path.
 
+## Source and generated files
+
+The structured front matter in `pieces/*.md` is the source of truth for piece metadata. Album titles live in the front matter of `albums/*.md`; the prose around each album's generated piece-list markers remains hand-authored.
+
+Do not edit these derived sections or files directly:
+
+- `notion/repertoire.csv`;
+- `curriculum/repertoire.md`;
+- content between `BEGIN GENERATED` and `END GENERATED` markers on piece and album pages.
+
+After adding or changing a piece or album, run:
+
+```sh
+python3 scripts/generate.py
+python3 scripts/generate.py --check
+```
+
+The first command updates every derived artifact. The second is the same validation used by continuous integration. It checks the schema, unique consecutive order, supported editions and skills, a direct Musicnotes URL with an embedded SKU, dated access verification, and byte-for-byte freshness of every generated output.
+
+Private Notion status and practice history are not synchronized. The generated CSV is a reusable import seed: its first piece is marked `Learning` and the remaining pieces are marked `Upcoming`.
+
 ## Copyright
 
 Do not commit sheet-music files, scans, recordings, cover art, or other copyrighted material unless you own the rights and clearly document the applicable license. Link to lawful sources instead.
@@ -37,6 +58,7 @@ Short factual metadata and original commentary are welcome. Quotations should be
 - Keep each change focused.
 - Use clear filenames and headings.
 - Check all links.
+- Regenerate derived artifacts and confirm the generated-files check passes.
 - Describe the musical or structural reason for the change.
 - Mention anything that remains uncertain or unverified.
 

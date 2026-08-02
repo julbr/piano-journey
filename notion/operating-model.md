@@ -19,8 +19,10 @@ The durable rule is: **GitHub describes the path; Notion records the experience 
 6. A private discovery may be promoted to GitHub only after it is rewritten as generally useful curriculum guidance.
 7. GitHub wins for album, order, public difficulty, recommended edition, public skills, and verified links.
 8. Notion wins for personal status, dates, ownership, import state, rating, next focus, notes, and recordings.
-9. When the public curriculum changes, update its public metadata in Notion without deleting private history.
-10. No automatic synchronization exists yet.
+9. The structured front matter in the public piece pages is the canonical copy of reusable repertoire metadata.
+10. The repository generator derives the public repertoire table, album lists, and reusable Notion CSV from that metadata.
+11. When the public curriculum changes, update existing public metadata in the private Notion database without deleting private history.
+12. The CSV generation is automatic, but synchronization into a private Notion workspace remains manual by design.
 
 Copyrighted sheet-music PDFs stay in the licensed acquisition and practice systems. They must never be committed to GitHub. Private Notion URLs and workspace-specific IDs are also never required configuration.
 
@@ -32,8 +34,9 @@ A new piece is researched and accepted into the curriculum:
 2. Add the public metadata and rationale to GitHub.
 3. Assign the album and order.
 4. Add its public piece page.
-5. Add or import it into Notion as `Upcoming`.
-6. Keep ownership, import state, and practice plans private in Notion.
+5. Run the generator and commit its derived artifacts.
+6. Add or import it into Notion as `Upcoming`.
+7. Keep ownership, import state, and practice plans private in Notion.
 
 ## Personal fingering discovery
 

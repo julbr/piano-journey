@@ -29,14 +29,14 @@ See [the operating model](operating-model.md) for the source-of-truth rules and 
 
 ## Seed files
 
-- [`repertoire.csv`](repertoire.csv) contains the first seven public curriculum entries. It deliberately excludes private dates, notes, ratings, recordings, ownership, and import state.
+- [`repertoire.csv`](repertoire.csv) is generated from the canonical public piece pages and contains the first seven curriculum entries. It deliberately excludes private dates, notes, ratings, recordings, ownership, and import state.
 - [`practice-sessions.csv`](practice-sessions.csv) contains headers only. It creates no fake history and carries no workspace-specific relation IDs.
 - [`piece-page-template.md`](piece-page-template.md) is the private page structure for a repertoire item.
 - [`practice-session-template.md`](practice-session-template.md) is a sub-one-minute reflection prompt.
 - [`setup-guide.md`](setup-guide.md) gives the exact manual setup sequence.
 - [`operating-model.md`](operating-model.md) explains how information moves among the four tools.
 
-The blank `GitHub Piece` values in the seed are intentional. Add each public piece-page URL only after that page exists in your fork or in this repository.
+Every `GitHub Piece` value is generated from the corresponding public page. Do not edit this CSV directly; change the piece or album front matter and run `python3 scripts/generate.py` instead.
 
 ## Privacy boundary
 

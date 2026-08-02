@@ -34,17 +34,24 @@ GitHub describes the path; Notion records my experience of walking it. The [`not
 
 ## Repository map
 
+- [Current repertoire](curriculum/repertoire.md) — the generated public sequence and direct score links
 - [`curriculum/`](curriculum/) — the ordered learning path
-- [`pieces/`](pieces/) — notes on individual works
+- [`pieces/`](pieces/) — the canonical metadata and notes for individual works
 - [`composers/`](composers/) — composer guides and repertoire context
 - [`albums/`](albums/) — album-level guides and collections
 - [`notion/`](notion/) — reusable seed and operating guide for a private practice journal
 - [`templates/`](templates/) — reusable contribution templates
 - [`resources/`](resources/) — supporting references and learning resources
 
+## One source of truth
+
+Each public piece page owns its title, composer, place in the sequence, difficulty, edition, skills, and verified score access. A small generator derives the public repertoire table, album piece lists, score-access blocks, and reusable Notion CSV from those pages.
+
+I commit the derived files so they remain easy to read and import. Continuous integration regenerates them independently and rejects a change when the committed results are stale. See [CONTRIBUTING.md](CONTRIBUTING.md) for the editing workflow.
+
 ## Project status
 
-The repository is in its initial scaffolding stage. I'll add the curriculum and repertoire incrementally, checking every entry against my philosophy and sheet-access requirements.
+The first two albums and seven-piece re-entry sequence are now published. I'll extend the curriculum incrementally, checking every entry against my philosophy and sheet-access requirements.
 
 ## Contributing
 
